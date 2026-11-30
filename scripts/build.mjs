@@ -36,4 +36,13 @@ if (isMysql()) {
   }
 }
 
-execSync("npx next build", { stdio: "inherit" });
+if (isMysql() && !process.env.NEXT_BUILD_CPUS) {
+  // One static-generation process. More than that hits Hostinger's process cap
+  // (spawn EAGAIN) and the build exits during "Generating static pages".
+  process.env.NEXT_BUILD_CPUS = "1";
+}
+console.log(
+  `[build] static page workers: ${process.env.NEXT_BUILD_CPUS || "default"}`
+);
+
+execSync("npx next build", { stdio: "inherit", env: process.env });
