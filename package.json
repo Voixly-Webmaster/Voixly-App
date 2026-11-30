@@ -41,8 +41,8 @@
     "date-fns": "^4.1.0",
     "googleapis": "^172.0.0",
     "lucide-react": "^0.511.0",
-    "mysql2": "^3.24.2",
-    "next": "15.5.27",
+    "mysql2": "^3.26.0",
+    "next": "15.5.29",
     "next-auth": "5.0.0-beta.32",
     "next-themes": "^0.4.6",
     "react": "^19.1.0",
@@ -51,8 +51,7 @@
     "resend": "^4.5.1",
     "stripe": "^18.2.0",
     "tailwind-merge": "^3.3.0",
-    "tailwindcss-animate": "^1.0.7",
-    "zod": "^3.25.42"
+    "tailwindcss-animate": "^1.0.7"
   },
   "prisma": {
     "seed": "tsx prisma/seed.ts"
@@ -65,7 +64,7 @@
     "@types/react": "^19.1.5",
     "@types/react-dom": "^19.1.5",
     "eslint": "^9.27.0",
-    "eslint-config-next": "15.5.27",
+    "eslint-config-next": "15.5.29",
     "prisma": "^6.8.2",
     "tailwindcss": "^4.1.8",
     "tsx": "^4.19.4",
@@ -80,7 +79,9 @@
     "js-yaml": "4.3.2",
     "deepmerge-ts": "8.0.2",
     "postcss": "8.5.23",
-    "qs": "6.16.0",
+    "flatted": "3.5.0",
+    "minimatch@10": "11.0.10",
+    "qs": "6.16.2",
     "nanoid": "3.3.18"
   }
 }
